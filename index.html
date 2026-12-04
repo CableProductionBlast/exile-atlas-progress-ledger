@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en" class="layout-center">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Exile Atlas Progress Ledger — Atlas Ledger</title>
+  <meta name="description" content="Atlas Ledger is an offline exile atlas progress ledger for map completion, farm yield, XP pace and clear times, with reports and a session diary.">
+  <meta name="keywords" content="exile atlas progress ledger, atlas map progress tracker, farm yield tracker desktop, xp pace tracker, clear time analysis tool, offline progression journal, session diary for arpgs">
+  <meta name="author" content="Atlas Ledger">
+  <meta name="robots" content="index,follow">
+  <meta name="theme-color" content="#0b0d14">
+  <link rel="canonical" href="https://cableproductionblast.github.io/exile-atlas-progress-ledger/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Atlas Ledger">
+  <meta property="og:title" content="Exile Atlas Progress Ledger — Atlas Ledger">
+  <meta property="og:description" content="Atlas Ledger is an offline exile atlas progress ledger for map completion, farm yield, XP pace and clear times, with reports and a session diary.">
+  <meta property="og:url" content="https://cableproductionblast.github.io/exile-atlas-progress-ledger/">
+  <meta property="og:image" content="https://cableproductionblast.github.io/exile-atlas-progress-ledger/assets/hero.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Exile Atlas Progress Ledger — Atlas Ledger">
+  <meta name="twitter:description" content="Atlas Ledger is an offline exile atlas progress ledger for map completion, farm yield, XP pace and clear times, with reports and a session diary.">
+  <meta name="twitter:image" content="https://cableproductionblast.github.io/exile-atlas-progress-ledger/assets/hero.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&amp;family=Manrope:wght@400;500;600&amp;display=swap">
+  <link rel="stylesheet" href="assets/style.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Atlas Ledger", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Windows 10, Windows 11", "softwareVersion": "1.0.0", "description": "Atlas Ledger is an offline exile atlas progress ledger for map completion, farm yield, XP pace and clear times, with reports and a session diary.", "url": "https://cableproductionblast.github.io/exile-atlas-progress-ledger/", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "featureList": ["Atlas map progress", "Farm yield statistics", "XP tracking", "Clear-time analysis", "Progression reports", "Session diary"]}</script>
+</head>
+<body class="layout-center">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#"><span class="brand-mark">AL</span>Atlas Ledger</a>
+      <nav class="nav-links" aria-label="Page sections">
+        <a href="#how">Setup</a>
+        <a href="#faq">Help</a>
+        <a href="#features">Capabilities</a>
+        <a href="#safety">Boundaries</a>
+      </nav>
+      <a class="btn primary" href="#download">Get the file</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="wrap hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="dot"></span>Windows desktop · Companion</p>
+        <h1>Track atlas progress, farm yield and XP in one quiet ledger</h1>
+        <p class="tagline">Maps, yields, XP pace and clear times, logged locally — no account, no network.</p>
+        <p class="lede">An exile atlas progress ledger should answer one question quickly: what did this session actually produce? Atlas Ledger records map completion, farm yield, XP pace, clear times and short session notes in a single offline window built for single-player play.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#download">Get it</a>
+          <a class="btn ghost" href="#features">Look at the tools</a>
+        </div>
+        <ul class="chips"><li>Offline by default</li>
+<li>Typed, not scraped</li>
+<li>Plain-text reports</li>
+<li>Windows desktop</li></ul>
+      </div>
+      <figure class="hero-figure">
+        <img src="assets/hero.svg" width="1200" height="630" alt="Atlas Ledger – interface and feature overview">
+        <figcaption><span>A quiet desktop ledger for atlas progress</span><span>Version 1.0.0</span></figcaption>
+      </figure>
+    </section>
+
+    <section class="wrap download" id="download" aria-labelledby="download-title">
+      <div class="dl-copy">
+        <p class="eyebrow"><span class="dot"></span>Direct file</p>
+        <h2 id="download-title">Atlas Ledger package</h2>
+        <p>Download the current build from the releases page and keep it on the machine where you play. Launch it, create a profile and record your first session in a couple of minutes. Current channel holds 1.0.0; the link updates with each release.</p>
+        <dl class="facts">
+          <div><dt>Version</dt><dd>1.0.0</dd></div>
+          <div><dt>Target</dt><dd>Any recent Windows desktop</dd></div>
+          <div><dt>Session</dt><dd>Local, no network</dd></div>
+          <div><dt>Channel</dt><dd>Published</dd></div>
+        </dl>
+        <p class="fine">Run as administrator the first time to seed the settings directory. Later launches work unprivileged. Avoid read-only folders like Program Files. Windows 10 or Windows 11 on a desktop or laptop..</p>
+      </div>
+      <div class="dl-card">
+        <div class="pw-row">
+          <span class="pw-label">Archive Password</span>
+          <code id="pw">github</code>
+          <button class="copy" id="copyPw" type="button" aria-label="Copy the access code">Duplicate</button>
+        </div>
+        <div class="progress" id="dlProg" hidden>
+          <div class="bar"><i id="dlFill"></i></div>
+          <span id="dlPct" aria-live="polite">0%</span>
+        </div>
+        <button class="dl-btn" id="dlBtn" type="button">
+          <span class="dl-label">Get it</span>
+          <span class="size">v1.0.0</span>
+        </button>
+        <p class="dl-note">Nothing to activate. Accept the download prompt and extract anywhere you can write.</p>
+      </div>
+    </section>
+
+    <section class="wrap section" id="how" aria-labelledby="how-title">
+      <div class="section-head">
+        <h2 id="how-title">Three things between you and the app</h2>
+        <p>Extract, launch, configure - that is the complete setup.</p>
+      </div>
+      <div class="steps">
+        <div class="step reveal">
+          <span class="n">01</span>
+          <h3>Create a profile</h3>
+          <p>Set up a profile for the current league or character so progress, yield and XP stay separated instead of blending into one long history.</p>
+        </div>
+        <div class="step reveal">
+          <span class="n">02</span>
+          <h3>Record the session</h3>
+          <p>After each run, enter maps cleared, notable drops and experience gained; the ledger updates totals, pace and clear times as you type.</p>
+        </div>
+        <div class="step reveal">
+          <span class="n">03</span>
+          <h3>Read the report</h3>
+          <p>Open the report view at the end of the week to compare pace, spot weak maps and decide what the next session should focus on.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap section" id="faq" aria-labelledby="faq-title">
+      <div class="section-head">
+        <h2 id="faq-title">Answers first, install second</h2>
+        <p>The usual questions, kept short.</p>
+      </div>
+      <div class="faq-grid">
+        <details class="reveal">
+          <summary>Is this an official companion app?</summary>
+          <p>No. Atlas Ledger is an independent desktop notebook and is not affiliated with or endorsed by any game studio; names are used only to describe what you can track.</p>
+        </details>
+        <details class="reveal">
+          <summary>Does it read my game data automatically?</summary>
+          <p>No. You enter maps cleared, drops and experience yourself after each session, which keeps the tool fully offline and means it never touches the game.</p>
+        </details>
+        <details class="reveal">
+          <summary>What does the clear-time analysis actually compare?</summary>
+          <p>It compares the times you recorded for each map type and region, then highlights slow outliers and the layouts you finish fastest, so route choices come from your own numbers.</p>
+        </details>
+        <details class="reveal">
+          <summary>Can I keep several leagues separate?</summary>
+          <p>Yes. Each profile keeps its own maps, yield totals, XP pace and diary entries, and you can switch between them without merging histories or losing older sessions.</p>
+        </details>
+        <details class="reveal">
+          <summary>How are progression reports exported?</summary>
+          <p>Reports are generated as plain text inside the app and copied wherever you keep notes, so you can paste a weekly summary into a document or message.</p>
+        </details>
+        <details class="reveal">
+          <summary>Does it need an internet connection?</summary>
+          <p>No. Everything runs locally on your desktop, works with the network switched off, and keeps every entry in a local database you can back up yourself.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="wrap section" id="features" aria-labelledby="features-title">
+      <div class="section-head">
+        <h2 id="features-title">Feature rundown</h2>
+        <p>One panel, six jobs, no hidden tiers or upsell screens.</p>
+      </div>
+      <div class="features-grid">
+        <article class="feature reveal" data-feature="01">
+          <span class="num">01</span>
+          <h3>Atlas map progress</h3>
+          <p>Mark each map as cleared, in progress or skipped, and watch completion fill in per region so the atlas stops living in your head.</p>
+        </article>
+        <article class="feature reveal" data-feature="02">
+          <span class="num">02</span>
+          <h3>Farm yield statistics</h3>
+          <p>Log currency, fragments and drops per map, then read average yield per hour instead of guessing whether a farming route is worth repeating.</p>
+        </article>
+        <article class="feature reveal" data-feature="03">
+          <span class="num">03</span>
+          <h3>XP tracking</h3>
+          <p>Enter experience at the start and end of a session, and the ledger charts pace per hour against your recent average.</p>
+        </article>
+        <article class="feature reveal" data-feature="04">
+          <span class="num">04</span>
+          <h3>Clear-time analysis</h3>
+          <p>Compare how long each map type takes, spot the slow outliers, and see which layouts consistently finish faster than the rest.</p>
+        </article>
+        <article class="feature reveal" data-feature="05">
+          <span class="num">05</span>
+          <h3>Progression reports</h3>
+          <p>Generate a weekly or per-region report that sums maps, yield and XP, then export it as plain text for your own notes.</p>
+        </article>
+        <article class="feature reveal" data-feature="06">
+          <span class="num">06</span>
+          <h3>Session diary</h3>
+          <p>Write a short note after each run — what you tried, what worked, what to change — and read back the history before the next one.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap section" id="safety" aria-labelledby="safety-title">
+      <div class="safety">
+        <div>
+          <p class="eyebrow"><span class="dot"></span>Limits</p>
+          <h2 id="safety-title">Offline only, by design</h2>
+          <p class="note">Keep it to your own saves; these boundaries are deliberate.</p>
+        </div>
+        <ul>
+          <li>Built for offline, single-player play only; it never connects to a game service and never reads live game data.</li>
+          <li>You type in what you observed after a session; the ledger stores numbers and notes, not game state.</li>
+          <li>No claim is made about how any game or third-party service treats your account — use it as a personal record.</li>
+          <li>All entries stay on your machine in a local database; nothing is uploaded and there is no sign-in.</li>
+          <li>Respect the terms of the games you play; this tool is a record keeper, not a shortcut and not a substitute for playing.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="foot-grid">
+        <div>
+          <div class="foot-brand"><span class="brand-mark">AL</span>Atlas Ledger</div>
+          <p style="margin-top:10px;max-width:44ch">A quiet desktop ledger for atlas progress. Separate project for local sessions only.</p>
+        </div>
+        <div class="foot-meta">
+          Version 1.0.0 · 2026<br>
+          MIT · nothing leaves the machine
+        </div>
+      </div>
+      <p class="keywords">People also look for: exile atlas progress ledger, atlas map progress tracker, farm yield tracker desktop, xp pace tracker, clear time analysis tool, offline progression journal, session diary for arpgs, atlas-progress, map-completion, farm-yield, xp-tracking, clear-time-analysis, session-diary, progression-reports, offline-first</p>
+      <p style="margin-top:14px;font-size:.74rem">Independent software. Trademarks and game titles belong to their respective owners and are used for compatibility notes only.</p>
+    </div>
+  </footer>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>
